@@ -135,8 +135,14 @@
 
 # 15.
 
+dict = {}
+dict1 = {'Sales': ['Asha', 'Ravi'], 'Tech': ['Mina', 'Ravi']}
+for key in dict1:
+    for name in dict1[key]:
+        if name not in dict:
+            dict[name]=[]
+        dict[name].append(key)
 
-# dict1 = {'Sales': ['Asha', 'Ravi'], 'Tech': ['Mina', 'Ravi']}
-# for key in dict1:
-#     print(key, dict1[key])
-    
+for key, value in sorted(dict.items()):
+    print(f"{key}:{",".join(value)}")
+        
